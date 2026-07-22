@@ -2,7 +2,7 @@ cmake_minimum_required(VERSION 4.1)
 project(
     inkblot
     VERSION 0.1.0
-    DESCRIPTION "C++26 CMake Template"
+    DESCRIPTION "C++26 Game"
     LANGUAGES CXX
 )
 
